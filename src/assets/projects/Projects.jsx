@@ -6,6 +6,7 @@ const projectMeta = [
   {
     number: '01',
     key: 'webshop',
+    image: '/projects/webshop.webp',
     tags: ['HTML', 'JavaScript', 'CSS', 'PHP'],
     live: 'https://38252.hosts2.ma-cloud.nl/webshop/html/index.html',
     github: 'https://github.com/L1lmastersem/webshop',
@@ -20,6 +21,7 @@ const projectMeta = [
   {
     number: '03',
     key: 'tradingBot',
+    image: '/projects/trading-research.webp',
     sideProject: true,
     tags: ['Python', 'Pine Script', 'Pandas', 'JavaScript', 'Backtesting', 'Data analysis'],
     live: 'https://38252.hosts2.ma-cloud.nl/risk-safety-net/',
@@ -36,7 +38,7 @@ function ProjectRow({ meta, delay, t }) {
   return (
     <article
       ref={ref}
-      className={`project-item${visible ? ' is-visible' : ''}`}
+      className={`project-item${meta.image ? ' has-thumb' : ''}${visible ? ' is-visible' : ''}`}
       style={{ transitionDelay: `${delay}s` }}
     >
       <span className="project-number">{meta.number}</span>
@@ -64,25 +66,37 @@ function ProjectRow({ meta, delay, t }) {
             <li key={tag} className="project-tag">{tag}</li>
           ))}
         </ul>
+        <div className="project-links">
+          {meta.live && (
+            <a href={meta.live} className="project-link" target="_blank" rel="noopener noreferrer">
+              {t.projects.live}
+              <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
+                <path d="M1 10L10 1M10 1H3M10 1V8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </a>
+          )}
+          {meta.github && (
+            <a href={meta.github} className="project-link" target="_blank" rel="noopener noreferrer">
+              {t.projects.github}
+              <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
+                <path d="M1 10L10 1M10 1H3M10 1V8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </a>
+          )}
+        </div>
       </div>
-      <div className="project-links">
-        {meta.live && (
-          <a href={meta.live} className="project-link" target="_blank" rel="noopener noreferrer">
-            {t.projects.live}
-            <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
-              <path d="M1 10L10 1M10 1H3M10 1V8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </a>
-        )}
-        {meta.github && (
-          <a href={meta.github} className="project-link" target="_blank" rel="noopener noreferrer">
-            {t.projects.github}
-            <svg width="11" height="11" viewBox="0 0 11 11" fill="none" aria-hidden="true">
-              <path d="M1 10L10 1M10 1H3M10 1V8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </a>
-        )}
-      </div>
+      {meta.image && (
+        <a
+          href={meta.live || meta.github}
+          className="project-thumb"
+          target="_blank"
+          rel="noopener noreferrer"
+          tabIndex={-1}
+          aria-hidden="true"
+        >
+          <img src={meta.image} alt="" width="1200" height="750" loading="lazy" decoding="async" />
+        </a>
+      )}
     </article>
   );
 }
