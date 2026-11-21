@@ -34,10 +34,10 @@ export const translations = {
       items: {
         tradingBot: {
           title: 'Trading Research & Tools',
-          description: 'My biggest side project: designing and testing trading strategies for futures and crypto, and building the tools around them. I learned that a backtest that looks good is often wrong, so most of the work went into testing honestly: realistic fills, two years of data and checking results trade by trade.',
+          description: 'My biggest side project: designing and testing trading strategies for futures and crypto, and building the tools around them. I learned that a backtest that looks good is often wrong, so most of the work went into testing honestly: realistic fills, years of data it was never built on and checking results trade by trade.',
           timeline: [
             { phase: 'Start', text: 'A Python bot (CCXT, Pandas) with a desktop app and a live web dashboard that only traded when three timeframes agreed.' },
-            { phase: 'Strategies', text: 'Moved to TradingView and Python: backtested 86 strategies on crypto, index futures and gold against fixed rules (real costs, no lookahead). Three passed.' },
+            { phase: 'Strategies', text: 'Moved to TradingView, Python and machine learning: backtested 116 strategies on crypto, index futures and gold against fixed rules (real costs, no lookahead, holdout years). The gap pullback held up on six years of crypto data and on the Nasdaq.' },
             { phase: 'Now', text: 'A Python simulator and a browser tool that merge exported trades by date to test daily risk limits, plus a live indicator that tracks risk across multiple charts.' },
           ],
           insight: '“In my Opening Range Breakout (ORB) strategy, each chart looked safe on its own, but merged by date, the worst day across two symbols went 56% over the daily loss limit. The safety net brought it back under the limit by adjusting only 9 of 3,703 trades.”',
@@ -97,10 +97,10 @@ export const translations = {
       items: {
         tradingBot: {
           title: 'Trading Research & Tools',
-          description: 'Mijn grootste side project: tradingstrategieën voor futures en crypto ontwerpen en testen, en de tools eromheen bouwen. Ik leerde dat een backtest die er goed uitziet vaak niet klopt, dus het meeste werk zat in eerlijk testen: realistische fills, twee jaar aan data en resultaten trade voor trade controleren.',
+          description: 'Mijn grootste side project: tradingstrategieën voor futures en crypto ontwerpen en testen, en de tools eromheen bouwen. Ik leerde dat een backtest die er goed uitziet vaak niet klopt, dus het meeste werk zat in eerlijk testen: realistische fills, jaren aan data waarop hij niet gebouwd is en resultaten trade voor trade controleren.',
           timeline: [
             { phase: 'Begin', text: 'Een bot in Python (CCXT, Pandas) met een desktop-app en een live webdashboard, die alleen tradede als drie tijdframes het eens waren.' },
-            { phase: 'Strategieën', text: 'Overgestapt naar TradingView en Python: 86 strategieën gebacktest op crypto, indexfutures en goud volgens vaste regels (echte kosten, geen lookahead). Drie slaagden.' },
+            { phase: 'Strategieën', text: 'Overgestapt naar TradingView, Python en machine learning: 116 strategieën gebacktest op crypto, indexfutures en goud volgens vaste regels (echte kosten, geen lookahead, holdout-jaren). De gap pullback hield stand op zes jaar crypto-data en op de Nasdaq.' },
             { phase: 'Nu', text: 'Een Python-simulator en een webtool die geëxporteerde trades op datum samenvoegen om dagelijkse risicolimieten te testen, plus een live indicator die het risico over meerdere grafieken bijhoudt.' },
           ],
           insight: '“Bij mijn Opening Range Breakout-strategie (ORB) leek elke grafiek los veilig, maar samengevoegd op datum ging de slechtste dag over twee symbolen 56% over de dagelijkse verlieslimiet. Het safety net bracht dat terug onder de limiet door maar 9 van de 3.703 trades aan te passen.”',
