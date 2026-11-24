@@ -34,7 +34,7 @@ export const translations = {
       items: {
         tradingBot: {
           title: 'Trading Research & Tools',
-          description: 'My biggest side project: designing and testing trading strategies for futures and crypto, and building the tools around them. I learned that a backtest that looks good is often wrong, so most of the work went into testing honestly: realistic fills, years of data it was never built on and checking results trade by trade.',
+          description: 'My biggest side project: designing and testing trading strategies for futures and crypto, and building the tools around them. I learned that a backtest that looks good is often wrong, so most of the work went into testing honestly: realistic fills, years of data it was never built on and checking results trade by trade. I built it with AI tools, mainly Claude, and my own job was deciding what to test and checking every result.',
           timeline: [
             { phase: 'Start', text: 'A Python bot (CCXT, Pandas) with a desktop app and a live web dashboard that only traded when three timeframes agreed.' },
             { phase: 'Strategies', text: 'Moved to TradingView, Python and machine learning: backtested 116 strategies on crypto, index futures and gold against fixed rules (real costs, no lookahead, holdout years). The gap pullback held up on six years of crypto data and on the Nasdaq.' },
@@ -97,7 +97,7 @@ export const translations = {
       items: {
         tradingBot: {
           title: 'Trading Research & Tools',
-          description: 'Mijn grootste side project: tradingstrategieën voor futures en crypto ontwerpen en testen, en de tools eromheen bouwen. Ik leerde dat een backtest die er goed uitziet vaak niet klopt, dus het meeste werk zat in eerlijk testen: realistische fills, jaren aan data waarop hij niet gebouwd is en resultaten trade voor trade controleren.',
+          description: 'Mijn grootste side project: tradingstrategieën voor futures en crypto ontwerpen en testen, en de tools eromheen bouwen. Ik leerde dat een backtest die er goed uitziet vaak niet klopt, dus het meeste werk zat in eerlijk testen: realistische fills, jaren aan data waarop hij niet gebouwd is en resultaten trade voor trade controleren. Ik heb het gebouwd met AI-tools, vooral Claude. Mijn eigen werk was bepalen wat ik testte en elk resultaat controleren.',
           timeline: [
             { phase: 'Begin', text: 'Een bot in Python (CCXT, Pandas) met een desktop-app en een live webdashboard, die alleen tradede als drie tijdframes het eens waren.' },
             { phase: 'Strategieën', text: 'Overgestapt naar TradingView, Python en machine learning: 116 strategieën gebacktest op crypto, indexfutures en goud volgens vaste regels (echte kosten, geen lookahead, holdout-jaren). De gap pullback hield stand op zes jaar crypto-data en op de Nasdaq.' },
